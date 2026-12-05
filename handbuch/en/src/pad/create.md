@@ -25,7 +25,7 @@ A pad is a text that several people write at the same time. Everyone sees the ch
 2. Choose **Open or create**. If the pad exists, it opens. Otherwise NextPad creates a new, empty pad.
 
 Without a name, a pad with a random name is created. The templates under **Start from a template** come with an outline for group work or minutes.
-In an existing pad, the **Template** list in the toolbar inserts the same outlines at the cursor.
+In an existing pad, the **Template** list in the **Insert** menu inserts the same outlines at the cursor.
 
 ## Write together
 
@@ -34,8 +34,8 @@ In an existing pad, the **Template** list in the toolbar inserts the same outlin
 <figcaption>Each person writes in their own colour. The name tag shows where someone is writing.</figcaption>
 </figure>
 
-1. The **toolbar** formats the text: lists, indent, undo, font size, colour, alignment and headings under **Style**.
-2. The **eye** hides and shows the author colours.
+1. The **toolbar** formats the text: bold and italic, headings under **Style**, lists, link, table and undo. Font size, colour, alignment and indent are in the **Format** menu. Markdown, rating, page break and template are in the **Insert** menu.
+2. The **eye** on the right of the toolbar hides and shows the author colours.
 3. What another person writes appears at once in their colour. Here Jonas Weber added the last point.
 4. The number at the bottom right shows how many people are in the pad.
 
@@ -46,20 +46,20 @@ In an existing pad, the **Template** list in the toolbar inserts the same outlin
 <figcaption>“Participants” holds one's own name and everyone who is in the pad.</figcaption>
 </figure>
 
-1. Tap the number at the bottom right and enter one's own name under **My name**.
+1. Tap the number at the bottom right and enter one's own name under **My name**. Without a name you are called “Guest”.
 2. Whoever created the pad sees **My pad** here: how long it is kept, **Extend by a year** and **Delete pad**.
 3. Below are all people in the pad, with their colour.
 
 ## Share and save
 
 <figure class="np-bild">
-<img src="../medien/pad-teilen.png" alt="Open menu Share and export at the bottom left. Marked are the button Share and export, the entry Copy link and the list of export formats HTML, Markdown, Text, PDF and Print." width="1280" height="800" loading="lazy">
+<img src="../medien/pad-teilen.png" alt="Open menu Share and export at the bottom left. Marked are the button Share and export, the entry Copy link and the list of export formats HTML, Markdown, Word, Text, PDF and Print." width="1280" height="800" loading="lazy">
 <figcaption>Whoever opens the link writes along. The result can be saved in five formats.</figcaption>
 </figure>
 
 1. Open **Share and export** at the bottom left.
 2. Choose **Copy link** and pass the link on, for example in the chat of a video conference or in an email to the group. On a phone there is also **Share via device**.
-3. Under **Export this pad**, save the text as HTML, Markdown, plain text or PDF, or print it.
+3. Under **Export this pad**, save the text as HTML, Markdown, Word, plain text or PDF, or print it.
 
 ## Insert code
 
@@ -105,9 +105,10 @@ Both browsers then manage the pad. **Create new owner link** or **Revoke owner l
 
 - Without a password, anyone who knows the name or the link can read and write. A name with course and date is harder to guess. The password keeps strangers out but does not encrypt the content. Names and other personal data of third parties do not belong in such a pad.
 - For courses with fixed groups, the pad as an activity in [Moodle](../moodle/index.html) or [ILIAS](../ilias/index.html) is the better choice. Then only course members get in.
-- The pad belongs to the browser it was created in. **My pad**, extending, deleting and protection appear only there. If the data of this browser is cleared, only an owner link saved beforehand helps.
+- The pad belongs to the browser it was created in. **My pad**, extending, deleting and protection appear only there. If the data of this browser is cleared, only an owner link saved beforehand helps. Whoever is signed in through Moodle or ILIAS manages the pad with the account. An owner link is not needed then.
 - How long a pad is kept is set by whoever runs NextPad. Opening or editing extends the period.
 - **View earlier versions** at the bottom left shows how the text came about. Whoever created the pad can bring back an earlier version.
+- After an update of NextPad, a window that is still open shows “NextPad has been updated”. It then no longer writes to the pad. **Reload** brings the new version, the text in the pad stays. Copy any text that has not been saved yet first.
 
 ## Try it yourself
 

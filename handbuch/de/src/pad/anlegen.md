@@ -25,7 +25,7 @@ Ein Pad ist ein Text, an dem mehrere Personen gleichzeitig schreiben. Alle sehen
 2. **Öffnen oder anlegen** wählen. Gibt es das Pad schon, öffnet es sich. Sonst legt NextPad ein neues, leeres Pad an.
 
 Ohne Namen entsteht ein Pad mit Zufallsnamen. Die Vorlagen unter **Mit Vorlage beginnen** bringen eine Gliederung für Gruppenarbeit oder Protokoll mit.
-In einem bestehenden Pad fügt die Liste **Vorlage** in der Werkzeugleiste dieselben Gliederungen an der Cursorstelle ein.
+In einem bestehenden Pad fügt die Liste **Vorlage** im Menü **Einfügen** dieselben Gliederungen an der Cursorstelle ein.
 
 ## Gemeinsam schreiben
 
@@ -34,8 +34,8 @@ In einem bestehenden Pad fügt die Liste **Vorlage** in der Werkzeugleiste diese
 <figcaption>Jede Person schreibt in ihrer Farbe. Das Namensschild zeigt, wo jemand gerade schreibt.</figcaption>
 </figure>
 
-1. Die **Werkzeugleiste** formatiert den Text: Listen, Einrücken, Rückgängig, Schriftgröße, Farbe, Ausrichtung und unter **Stil** Überschriften.
-2. Das **Auge** blendet die Autorenfarben aus und wieder ein.
+1. Die **Werkzeugleiste** formatiert den Text: fett und kursiv, unter **Stil** Überschriften, Listen, Link, Tabelle und Rückgängig. Schriftgröße, Farbe, Ausrichtung und Einrücken stehen im Menü **Format**. Markdown, Bewertung, Seitenumbruch und Vorlage stehen im Menü **Einfügen**.
+2. Das **Auge** rechts in der Leiste blendet die Autorenfarben aus und wieder ein.
 3. Was eine andere Person schreibt, erscheint sofort in ihrer Farbe. Hier hat Jonas Weber den letzten Punkt ergänzt.
 4. Die Zahl unten rechts zeigt, wie viele gerade im Pad sind.
 
@@ -53,13 +53,13 @@ In einem bestehenden Pad fügt die Liste **Vorlage** in der Werkzeugleiste diese
 ## Teilen und sichern
 
 <figure class="np-bild">
-<img src="../medien/pad-teilen.png" alt="Geöffnetes Menü Teilen und exportieren unten links. Markiert sind der Knopf Teilen und exportieren, der Eintrag Link kopieren und die Liste der Exportformate HTML, Markdown, Text, PDF und Drucken." width="1280" height="800" loading="lazy">
+<img src="../medien/pad-teilen.png" alt="Geöffnetes Menü Teilen und exportieren unten links. Markiert sind der Knopf Teilen und exportieren, der Eintrag Link kopieren und die Liste der Exportformate HTML, Markdown, Word, Text, PDF und Drucken." width="1280" height="800" loading="lazy">
 <figcaption>Wer den Link öffnet, schreibt mit. Das Ergebnis lässt sich in fünf Formaten sichern.</figcaption>
 </figure>
 
 1. Unten links **Teilen und exportieren** öffnen.
 2. **Link kopieren** wählen und den Link weitergeben, etwa im Chat einer Videokonferenz oder in einer Mail an die Gruppe. Auf dem Telefon gibt es zusätzlich **Über das Gerät teilen**.
-3. Unter **Aktuelles Pad exportieren** den Text als HTML, Markdown, reinen Text oder PDF sichern oder drucken.
+3. Unter **Aktuelles Pad exportieren** den Text als HTML, Markdown, Word, reinen Text oder PDF sichern oder drucken.
 
 ## Code einfügen
 
@@ -105,9 +105,10 @@ Beide Browser verwalten das Pad danach. **Neuen Besitz-Link erstellen** oder **B
 
 - Ohne Passwort kann mitlesen und mitschreiben, wer den Namen oder den Link kennt. Ein Name mit Kurs und Datum ist schwerer zu erraten. Das Passwort hält Fremde fern, verschlüsselt den Inhalt aber nicht. Namen und andere persönliche Daten Dritter gehören nicht in ein solches Pad.
 - Für Kurse mit festen Gruppen eignet sich das Pad als Aktivität in [Moodle](../moodle/index.html) oder [ILIAS](../ilias/index.html). Dann kommen nur Kursmitglieder hinein.
-- Das Pad gehört dem Browser, in dem es angelegt wurde. Nur dort erscheinen **Mein Pad**, die Verlängerung, das Löschen und der Schutz. Werden die Daten dieses Browsers gelöscht, hilft nur ein vorher gesicherter Besitz-Link.
+- Das Pad gehört dem Browser, in dem es angelegt wurde. Nur dort erscheinen **Mein Pad**, die Verlängerung, das Löschen und der Schutz. Werden die Daten dieses Browsers gelöscht, hilft nur ein vorher gesicherter Besitz-Link. Wer über Moodle oder ILIAS angemeldet ist, verwaltet das Pad mit dem Konto. Ein Besitz-Link ist dann nicht nötig.
 - Wie lange ein Pad bleibt, legt der Betrieb fest. Öffnen oder Bearbeiten verlängert die Frist.
 - Unten links zeigt **Frühere Stände ansehen**, wie der Text entstanden ist. Wer das Pad angelegt hat, kann einen früheren Stand zurückholen.
+- Nach einem Update von NextPad zeigt ein noch offenes Fenster „NextPad wurde aktualisiert“. Es schreibt dann nicht mehr mit. **Neu laden** holt den neuen Stand, der Text im Pad bleibt erhalten. Text, der noch nicht gespeichert ist, vorher kopieren.
 
 ## Selbst ausprobieren
 
